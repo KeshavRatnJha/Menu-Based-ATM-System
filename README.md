@@ -9,7 +9,7 @@
 <br>
 
 <a href="https://github.com/KeshavRatnJha/Menu-Based-ATM-System">
-  <img src="https://i.ibb.co/hFjx7TWV/Menu-Based-ATM-Program-Cover-Image-By-Keshav-Jha.png" alt="Menu Based ATM System Cover Image" width="75%">
+  <img src="https://github.com/user-attachments/assets/3bc9fecf-c0a2-4a10-9d61-ab10cbc974c8" alt="Menu Based ATM System Cover Image" width="75%" />
 </a>
 </div>
 
